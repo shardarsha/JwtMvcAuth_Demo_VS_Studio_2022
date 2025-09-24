@@ -1,0 +1,6 @@
+@PracticeJWTtokenProject_HostAddress = http://localhost:5140
+
+GET {{PracticeJWTtokenProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
